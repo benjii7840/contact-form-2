@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <form>
+      <h1>Contact Us</h1>
+
+      <!-- First & Last Name -->
+      <div class="form-group">
+        <div class="input-group">
+          <label for="name">First Name*</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="input-group">
+          <label for="surname">Last Name*</label>
+          <input type="text" id="surname" name="surname" required>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="input-group">
+        <label for="email">Email Address*</label>
+        <input type="email" id="email" name="email" required>
+      </div><br><br>
+
+      <div class="form-group">
+          <!-- Phone Number -->
+          <div class="input-group radio-box">
+            <div class="radio-container">
+              <label for="phone">
+                <input type="radio" id="phone" name="reason" value="phone number">
+                Phone Number
+              </label>
+            </div>
+          </div>
+          <!-- Query -->
+          <div class="input-group radio-box">
+            <div class="radio-container">
+              <label for="query">
+                <input type="radio" id="query" name="reason" value="query">
+                Query
+              </label>
+            </div>
+          </div>
+        </div><br>
+      
+      <!-- Message -->
+      <div class="input-group">
+        <label for="message">Message*</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+      </div>
+      <br>
+      <div>
+        <div>
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I agree to the Terms and Conditions</label>
+        </div>
+      </div>
+      <br>
+      <div class="input-group submit-btn">
+        <button type="submit">Submit</button>
+      </div> 
+    </form>
+    <div id="popup" style="display:none;">
+      <span>Your message has been sent!</span>
+    </div>
+  </div>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
